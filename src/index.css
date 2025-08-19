@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+/* helpers opcionales */
+:root { color-scheme: dark; }
+body { @apply bg-zinc-900 text-zinc-100; }
+.container { @apply max-w-6xl mx-auto px-6; }
